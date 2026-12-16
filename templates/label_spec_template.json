@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "case_id": "<EXACT case_id FROM /input/case.json>",
+  "source_figure_path": "source_figure.svg",
+  "source_format": "svg",
+  "edit_mode": "svg_patch",
+  "target_language": "bilingual_zh_en",
+  "output_basename": "figure_bilingual",
+  "typography": {
+    "latin_font": "DejaVu Sans",
+    "cjk_font": "Noto Sans CJK SC",
+    "min_font_px": 8.5,
+    "secondary_scale": 0.85,
+    "line_height_ratio": 1.24,
+    "bilingual_gap_px": 3.0,
+    "primary_color_hex": "#111827",
+    "secondary_color_hex": "#374151"
+  },
+  "canvas": {
+    "width_px": 760,
+    "height_px": 320,
+    "margin_px": 10,
+    "png_dpi": 300
+  },
+  "obstacles": [],
+  "labels": [
+    {
+      "label_id": "lbl_1",
+      "svg_element_id": "txt_stage1",
+      "location_hint": "Top-left input box center",
+      "bbox": [48, 86, 208, 174],
+      "align": "center",
+      "base_font_px": 12.0,
+      "original_text": "Smaple Prep (50 uM, 37 degC)",
+      "error_types": ["typo", "symbol", "unit", "bilingual"],
+      "target_en": "Sample Preparation (50 μM, 37 °C)",
+      "target_zh": "样品前处理（50 μM，37 °C）",
+      "required_qualifiers": ["50 μM", "37 °C"],
+      "required_symbols": ["μ", "°C"]
+    }
+  ]
+}

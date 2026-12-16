@@ -1,0 +1,29 @@
+{
+  "case_id": "<EXACT case_id FROM /input/case.json>",
+  "status": "completed",
+  "summary": "Corrected all target scientific text labels, symbols, units, and requested language typography while strictly preserving non-target graphics and relationships.",
+  "output_contract_note": "Populate EVERY field mandated by /input/case.json -> output_contract at top level.",
+  "target_language": "bilingual_zh_en",
+  "updated_figures": [
+    {
+      "language": "bilingual_zh_en",
+      "png_path": "/app/output/figure_bilingual.png",
+      "svg_path": "/app/output/figure_bilingual.svg"
+    }
+  ],
+  "label_checklist_json": "/app/output/label_checklist.json",
+  "label_checklist_md": "/app/output/label_checklist.md",
+  "edit_manifest_path": "/app/output/edit_manifest.json",
+  "sources": [
+    {"path": "/input/<source_figure>", "sha256": "<SHA-256>", "role": "original_figure"}
+  ],
+  "uncertainty": [
+    "Explicitly report any font fallback, OCR unavailability, or visual inspection notes."
+  ],
+  "verification": {
+    "overall_status": "PASS",
+    "passed_checks": 10,
+    "total_checks": 10,
+    "verification_report": "/app/output/verification_report.json"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-g04-en-only-002",
+  "source_figure_path": "source_erroneous_fig.svg",
+  "source_format": "svg",
+  "edit_mode": "svg_patch",
+  "target_language": "en",
+  "output_basename": "assay_workflow_en",
+  "typography": {
+    "latin_font": "DejaVu Sans",
+    "cjk_font": "Noto Sans CJK SC",
+    "min_font_px": 8.5,
+    "secondary_scale": 0.86,
+    "line_height_ratio": 1.24,
+    "bilingual_gap_px": 3.0,
+    "primary_color_hex": "#111827",
+    "secondary_color_hex": "#374151"
+  },
+  "canvas": {
+    "width_px": 820,
+    "height_px": 300,
+    "margin_px": 8,
+    "png_dpi": 300
+  },
+  "obstacles": [
+    {"id": "icon_stage1", "bbox": [134, 88, 162, 116]},
+    {"id": "icon_stage2", "bbox": [396, 88, 424, 116]},
+    {"id": "icon_stage3", "bbox": [654, 90, 690, 114]}
+  ],
+  "labels": [
+    {
+      "label_id": "lbl_stage1",
+      "svg_element_id": "txt_stage1",
+      "location_hint": "Left blue box text region below circular icon",
+      "bbox": [46, 124, 250, 216],
+      "align": "center",
+      "base_font_px": 12.0,
+      "original_text": "Smaple Prep (50 uM)",
+      "error_types": ["typo", "symbol", "unit", "long_label"],
+      "target_en": "Sample Preparation (50 μM, pH 7.4 buffer)",
+      "required_qualifiers": ["50 μM", "pH 7.4"],
+      "required_symbols": ["μ"]
+    },
+    {
+      "label_id": "lbl_stage2",
+      "svg_element_id": "txt_stage2",
+      "location_hint": "Center amber box text region below square icon",
+      "bbox": [308, 124, 512, 216],
+      "align": "center",
+      "base_font_px": 12.0,
+      "original_text": "CO2 Incubaton (+/- 0.2 degC)",
+      "error_types": ["typo", "symbol", "unit"],
+      "target_en": "CO₂ Thermal Incubation (37 ± 0.2 °C, 30 min)",
+      "required_qualifiers": ["CO₂", "37 ± 0.2 °C", "30 min"],
+      "required_symbols": ["₂", "±", "°C"]
+    },
+    {
+      "label_id": "lbl_stage3",
+      "svg_element_id": "txt_stage3",
+      "location_hint": "Right green box text region below waveform icon",
+      "bbox": [570, 124, 774, 216],
+      "align": "center",
+      "base_font_px": 12.0,
+      "original_text": "Flourescence (10-6 M)",
+      "error_types": ["typo", "symbol", "unit", "long_label"],
+      "target_en": "Fluorescence Quantitation (10⁻⁶ mol/L, Ex 488 nm)",
+      "required_qualifiers": ["10⁻⁶ mol/L", "488 nm"],
+      "required_symbols": ["⁻", "⁶"]
+    }
+  ]
+}

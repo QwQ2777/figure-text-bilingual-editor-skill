@@ -1,0 +1,4 @@
+label_id,original_text,target_zh,target_en,required_symbols
+lbl_stage1,"Smaple Prep (50 uM)","样品前处理（50 μM，pH 7.4）","Sample Preparation (50 μM, pH 7.4)",μ
+lbl_stage2,"CO2 Incubaton (+/- 0.2 degC)","CO₂ 恒温培养（37 ± 0.2 °C）","CO₂ Thermal Incubation (37 ± 0.2 °C)","₂;±;°C"
+lbl_stage3,"Flourescence (10-6 M)","荧光定量检测（10⁻⁶ mol/L，n = 3）","Fluorescence Quantitation (10⁻⁶ mol/L, n = 3)","⁻;⁶"

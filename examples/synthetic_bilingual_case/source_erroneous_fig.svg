@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect id="canvas_bg" x="0" y="0" width="820" height="300" fill="#FFFFFF"/>
+  <text id="txt_nontarget_title" x="410" y="38" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F2937">Synthetic Cellular Assay Workflow (Non-Target Graphics Frozen)</text>
+
+  <!-- Stage 1 -->
+  <rect id="box_stage1" x="36" y="76" width="224" height="148" rx="10" ry="10" fill="#E8F1FA" stroke="#0072B2" stroke-width="1.8"/>
+  <circle cx="148" cy="102" r="12" fill="#FFFFFF" stroke="#0072B2" stroke-width="1.8"/>
+  <text id="txt_stage1" x="148" y="164" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">Smaple Prep (50 uM)</text>
+
+  <!-- Arrow 1->2 -->
+  <line id="edge_1_2" x1="260" y1="150" x2="296" y2="150" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- Stage 2 -->
+  <rect id="box_stage2" x="298" y="76" width="224" height="148" rx="10" ry="10" fill="#FEF3E2" stroke="#E69F00" stroke-width="1.8"/>
+  <rect x="398" y="90" width="24" height="24" rx="4" fill="#FFFFFF" stroke="#E69F00" stroke-width="1.8"/>
+  <text id="txt_stage2" x="410" y="164" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">CO2 Incubaton (+/- 0.2 degC)</text>
+
+  <!-- Arrow 2->3 -->
+  <line id="edge_2_3" x1="522" y1="150" x2="558" y2="150" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- Stage 3 -->
+  <rect id="box_stage3" x="560" y="76" width="224" height="148" rx="10" ry="10" fill="#E6F5F0" stroke="#009E73" stroke-width="1.8"/>
+  <polyline points="656,106 664,106 669,93 675,111 680,98 688,106" fill="none" stroke="#009E73" stroke-width="2.0"/>
+  <text id="txt_stage3" x="672" y="164" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#111827">Flourescence (10-6 M)</text>
+
+  <!-- Preserved non-target footer -->
+  <text id="txt_nontarget_footer" x="410" y="266" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="#64748B">Non-target schematic icons, arrows, and colors remain strictly unchanged.</text>
+</svg>

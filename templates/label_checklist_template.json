@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "case_id": "<EXACT case_id>",
+  "target_language": "bilingual_zh_en",
+  "total_labels": 1,
+  "verified_labels": 1,
+  "items": [
+    {
+      "label_id": "lbl_1",
+      "location_hint": "Top-left input box center",
+      "error_types": ["typo", "symbol", "unit", "bilingual"],
+      "original_text": "Smaple Prep (50 uM, 37 degC)",
+      "target_text_rendered": "样品前处理（50 μM，37 °C）\nSample Preparation (50 μM, 37 °C)",
+      "required_symbols_present": true,
+      "qualifiers_preserved": true,
+      "language_compliant": true,
+      "wrap_lines": [
+        "样品前处理（50 μM，37 °C）",
+        "Sample Preparation",
+        "(50 μM, 37 °C)"
+      ],
+      "resolved_font_px": 11.5,
+      "overflow_or_overlap": false,
+      "verification_status": "PASS"
+    }
+  ]
+}
